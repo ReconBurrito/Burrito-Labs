@@ -1,0 +1,19 @@
+# Hook self-protection
+.claude/hooks/*
+.claude/settings.json
+# Git internals
+.git/*
+*/.git/*
+# Plaintext env files and keys
+.env
+.env.*
+*/.env
+*/.env.*
+*.key
+*.pem
+*.p12
+*.pfx
+id_rsa*
+id_ed25519*
+*/id_rsa*
+*/id_ed25519*
